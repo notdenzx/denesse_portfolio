@@ -3,6 +3,8 @@ const navLinks = document.querySelectorAll(".nav-link");
 const navbar = document.querySelector(".navbar");
 const navbarCollapse = document.querySelector(".navbar-collapse");
 const certificateModal = document.querySelector("#certificateModal");
+const certificateModalFrame = document.querySelector("#certificateModalFrame");
+const certificateModalPlaceholder = document.querySelector("#certificateModalPlaceholder");
 const themeToggle = document.querySelector("#themeToggle");
 const themeIcon = themeToggle.querySelector("i");
 
@@ -64,6 +66,16 @@ if (certificateModal) {
         const button = event.relatedTarget;
         document.querySelector("#certificateModalLabel").textContent = button.dataset.certificateTitle;
         document.querySelector("#certificateModalLabelText").textContent = `${button.dataset.certificateLabel} preview`;
+        const certificateUrl = button.dataset.certificateUrl;
+        certificateModalFrame.hidden = !certificateUrl;
+        certificateModalPlaceholder.hidden = Boolean(certificateUrl);
+        certificateModalFrame.src = certificateUrl || "";
+    });
+
+    certificateModal.addEventListener("hidden.bs.modal", () => {
+        certificateModalFrame.src = "";
+        certificateModalFrame.hidden = true;
+        certificateModalPlaceholder.hidden = false;
     });
 }
 

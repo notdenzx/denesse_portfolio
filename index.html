@@ -486,6 +486,26 @@
                     </article>
                 </div>
 
+                <div class="col-md-6">
+                    <article class="certification-card">
+                        <div class="certificate-preview" aria-label="Computer hardware basics certificate preview">
+                            <i class="bi bi-pc-display"></i>
+                            <span>Certificate 03</span>
+                        </div>
+                        <div class="certification-content">
+                            <div>
+                                <span class="certification-year">Certificate</span>
+                                <h3>Computer Hardware Basics</h3>
+                                <p class="certification-issuer">Cisco Networking Academy</p>
+                                <p>Training in computer hardware components, maintenance, and troubleshooting fundamentals.</p>
+                            </div>
+                            <button class="btn btn-dark certificate-button" type="button" data-bs-toggle="modal" data-bs-target="#certificateModal" data-certificate-title="Computer Hardware Basics" data-certificate-label="Certificate 03" data-certificate-url="hardware.pdf">
+                                <i class="bi bi-arrows-fullscreen"></i> View Certificate
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
             </div>
 
         </div>
@@ -501,10 +521,11 @@
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body">
-                    <div class="certificate-modal-preview">
+                    <div class="certificate-modal-preview" id="certificateModalPlaceholder">
                         <i class="bi bi-award"></i>
                         <span id="certificateModalLabelText">Certificate preview</span>
                     </div>
+                    <iframe id="certificateModalFrame" class="certificate-modal-frame" title="Certificate document preview" hidden></iframe>
                 </div>
             </div>
         </div>

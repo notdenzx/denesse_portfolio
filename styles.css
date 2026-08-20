@@ -84,6 +84,7 @@ h1, h2, h3, .navbar-brand { font-family: 'Space Grotesk', sans-serif; }
 .certificate-modal { border: 1px solid #333; border-radius: 3px; }
 .certificate-modal .modal-header { border-bottom-color: var(--line); }
 .certificate-modal-preview { min-height: 350px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; background: #e8e8e8; color: #222; font-family: 'Space Grotesk', sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+.certificate-modal-frame { width: 100%; min-height: 65vh; border: 0; background: #fff; }
 .social-links { display: flex; justify-content: center; gap: 1.5rem; margin-top: 1.5rem; }
 .social-links a { color: #444; font-size: .9rem; font-weight: 600; text-decoration: none; }
 .social-links a:hover { color: #000; }
