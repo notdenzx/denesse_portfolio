@@ -3,113 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="theme-color" content="#f7e9ed">
     <title>Denesse | Portfolio</title>
 
-    <!-- Bootstrap CSS -->
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-        rel="stylesheet"
-    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Bootstrap Icons -->
-    <link
-        rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
-    >
-
-    <!-- Custom CSS -->
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
 
-    <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+    <!-- NAVIGATION -->
+    <header class="site-header" id="navbar">
+        <nav class="nav-shell" aria-label="Main navigation">
+            <div class="brand-area">
+                <a class="brand" href="#home">DENESSE<span>.</span></a>
 
-        <div class="container">
-
-            <a class="navbar-brand" href="#home">
-                DENESSE
-            </a>
-
-            <button
-                class="theme-toggle"
-                type="button"
-                id="themeToggle"
-                aria-label="Switch to dark mode"
-                title="Switch to dark mode"
-            >
-                <i class="bi bi-moon-stars-fill" aria-hidden="true"></i>
-            </button>
-
-            <button
-                class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#navbarNav"
-                aria-controls="navbarNav"
-                aria-expanded="false"
-                aria-label="Toggle navigation"
-            >
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="navbarNav">
-
-                <ul class="navbar-nav ms-auto">
-
-                    <li class="nav-item">
-                        <a class="nav-link active" href="#home">Home</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#about">About</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#skills">Skills</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#projects">Projects</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#certifications">Certifications</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact</a>
-                    </li>
-
-                </ul>
-
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">
+                    <span class="theme-icon" aria-hidden="true">☾</span>
+                </button>
             </div>
 
-        </div>
+            <div class="nav-actions">
+                <button class="menu-toggle" id="menuToggle" type="button"
+                    aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
 
-    </nav>
+            <div class="nav-menu" id="primaryNav">
+                <a class="nav-link active" href="#home">Home</a>
+                <a class="nav-link" href="#about">About</a>
+                <a class="nav-link" href="#skills">Skills</a>
+                <a class="nav-link" href="#projects">Projects</a>
+                <a class="nav-link" href="#certifications">Certifications</a>
+                <a class="nav-link" href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
 
+    <main>
 
-    <!-- HERO -->
-    <section id="home" class="hero-section">
-
-        <div class="container">
-
+        <!-- HOME -->
+        <section id="home" class="hero-section">
             <div class="hero-content">
-
-                <p class="hero-small-text">
-                    HELLO, I'M
-                </p>
-
-                <h1>
-                    DENESSE BANAAG
-                </h1>
-
-                <h2>
-                    BSIT Student 
-                </h2>
+                <p class="eyebrow">HELLO, I'M</p>
+                <h1>DENESSE<br>BANAAG<span>.</span></h1>
+                <h2>BSIT Student</h2>
 
                 <p class="hero-description">
                     I enjoy building websites, learning new technologies,
@@ -117,451 +59,539 @@
                 </p>
 
                 <div class="hero-buttons">
-
-                    <a href="#projects" class="btn btn-primary">
-                        View My Work
+                    <a href="#projects" class="button button-dark">
+                        View My Work <span aria-hidden="true">↗</span>
                     </a>
-
-                    <a href="#about" class="btn btn-outline-light">
-                        About Me
-                    </a>
-
+                    <a href="#about" class="button button-outline">About Me</a>
                 </div>
-
             </div>
 
-        </div>
+            <a href="#about" class="scroll-down" aria-label="Scroll to About Me">↓</a>
+        </section>
 
-        <a href="#about" class="scroll-down">
-            <i class="bi bi-chevron-down"></i>
-        </a>
-
-    </section>
-
-
-    <!-- ABOUT -->
-    <section id="about" class="section">
-
-        <div class="container">
-
-            <div class="section-title">
-                <p>GET TO KNOW ME</p>
-                <h2>About Me</h2>
+        <!-- ABOUT -->
+        <section id="about" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About Me<span>.</span></h2>
             </div>
 
-            <div class="row align-items-center g-5">
-
-                <div class="col-lg-5">
-
-                    <div class="about-image">
-
-                        <img
-                            src="profile.jpg"
-                            alt="Denesse"
-                            class="img-fluid"
-                        >
-
-                    </div>
-
+            <div class="about-layout">
+                <div class="about-image">
+                    <img src="images/profile.jpg" alt="Portrait of Denesse">
                 </div>
 
-                <div class="col-lg-7">
+                <div class="about-content">
+                    <h3>Hi, I'm Denesse.</h3>
 
-                    <div class="about-content">
+                    <p>
+                        I'm currently a 2nd year student pursuing a Bachelor
+                        of Science in Information Technology with an interest
+                        in web development, programming, and computer hardware.
+                    </p>
 
-                        <h3>
-                            Hi, I'm Denesse 👋
-                        </h3>
+                    <p>
+                        I'm continuously learning and improving my skills by
+                        building projects and experimenting with different
+                        technologies.
+                    </p>
 
-                        <p>
-                            I'm currently a 2nd year student pursuing a Bachelor of Science in
-                            Information Technology with an interest
-                            in web development, programming, and computer hardware. 
-                        </p>
+                    <p>
+                        My goal is to become a developer who can create useful,
+                        simple, and enjoyable digital experiences.
+                    </p>
 
-                        <p>
-                            I'm continuously learning and improving my
-                            skills by building projects and experimenting
-                            with different technologies.
-                        </p>
-
-                        <p>
-                            My goal is to become a developer who can create
-                            useful, simple, and enjoyable digital experiences.
-                        </p>
-
-                        <div class="about-details">
-                            <div>
-                                <span class="detail-label">Interests</span>
-                                <strong>Web development, UI design, and computer hardware</strong>
-                            </div>
-                            <div>
-                                <span class="detail-label">Current focus</span>
-                                <strong>Building practical projects and growing as a developer</strong>
-                            </div>
+                    <div class="about-details">
+                        <div>
+                            <span class="detail-label">Interests</span>
+                            <strong>Web development, UI design, and computer hardware</strong>
                         </div>
 
+                        <div>
+                            <span class="detail-label">Current focus</span>
+                            <strong>Building practical projects and growing as a developer</strong>
+                        </div>
                     </div>
+                </div>
+            </div>
+        </section>
 
+        <!-- TECH STACK -->
+        <section id="skills" class="section skills-section">
+            <div class="section-heading section-heading-row">
+                <div>
+                    <p class="eyebrow">TECH STACK</p>
+                    <h2>Tech stack<span>.</span></h2>
                 </div>
 
+                <button class="pill-button" id="openSkills" type="button">
+                    View All Skills <span aria-hidden="true">↗</span>
+                </button>
             </div>
 
-        </div>
+            <div class="stack-grid">
 
-    </section>
+                <article class="stack-card">
+                    <div class="stack-icon" aria-hidden="true">&lt;/&gt;</div>
+                    <h3>Frontend</h3>
+                    <ul style="list-style: none; padding-left: 0;">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>Bootstrap</li>
+                    </ul>
+                </article>
 
+                <article class="stack-card">
+                    <div class="stack-icon" aria-hidden="true">⌘</div>
+                    <h3>Backend &amp; Mobile</h3>
+                    <ul style="list-style: none; padding-left: 0;">
+                        <li>Python</li>
+                        <li>Kotlin</li>
+                    </ul>
+                </article>
 
-    <!-- SKILLS -->
-    <section id="skills" class="section">
+                <article class="stack-card">
+                    <div class="stack-icon" aria-hidden="true">▤</div>
+                    <h3>Database &amp; Cloud / BaaS</h3>
+                    <ul style="list-style: none; padding-left: 0;">
+                        <li>MySQL</li>
+                        <li>Firebase</li>
+                        <li>Cloudinary</li>
+                    </ul>
+                </article>
 
-        <div class="container">
-
-            <div class="section-title">
-
-                <p>WHAT I USE</p>
-
-                <h2>My Skills</h2>
-
-            </div>
-
-            <div class="row g-4">
-
-                <div class="col-md-4">
-
-                    <div class="skill-card">
-
-                        <i class="bi bi-filetype-html"></i>
-
-                        <h3>HTML</h3>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-4">
-
-                    <div class="skill-card">
-
-                        <i class="bi bi-filetype-css"></i>
-
-                        <h3>CSS</h3>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-4">
-
-                    <div class="skill-card">
-
-                        <i class="bi bi-filetype-js"></i>
-
-                        <h3>JavaScript</h3>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-4">
-
-                    <div class="skill-card">
-
-                        <i class="bi bi-bootstrap"></i>
-
-                        <h3>Bootstrap</h3>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-4">
-
-                    <div class="skill-card">
-
-                        <i class="bi bi-code-slash"></i>
-
-                        <h3>Python</h3>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-4">
-
-                    <div class="skill-card">
-
-                        <i class="bi bi-database"></i>
-
-                        <h3>MySQL</h3>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-4">
-
-                    <div class="skill-card">
-
-                        <i class="bi bi-git"></i>
-
-                        <h3>Git / GitHub</h3>
-
-                    </div>
-
-                </div>
+                <article class="stack-card">
+                    <div class="stack-icon" aria-hidden="true">⑂</div>
+                    <h3>Tools / Version Control</h3>
+                    <ul style="list-style: none; padding-left: 0;">
+                        <li>Git / GitHub</li>
+                    </ul>
+                </article>
 
             </div>
+        </section>
 
-        </div>
+        <!-- ALL SKILLS OVERLAY -->
+        <section class="skills-overlay" id="skillsOverlay"
+            aria-hidden="true" aria-labelledby="allSkillsTitle">
 
-    </section>
+            <div class="skills-overlay-panel" role="dialog"
+                aria-modal="true" aria-labelledby="allSkillsTitle">
 
+                <button class="overlay-close" id="closeSkills"
+                    type="button" aria-label="Close all skills">×</button>
 
-    <!-- PROJECTS -->
-    <section id="projects" class="section">
+                <p class="eyebrow">COMPLETE TOOLKIT</p>
+                <h2 id="allSkillsTitle">All skills<span>.</span></h2>
 
-        <div class="container">
+                <div class="all-skills-grid">
 
-            <div class="section-title">
-
-                <p>WHAT I'VE BUILT</p>
-
-                <h2>My Projects</h2>
-
-            </div>
-
-            <div class="row g-4">
-
-                <div class="col-lg-4">
-
-                    <div class="project-card">
-
-                        <div class="project-image">
-                            Project 01
-                        </div>
-
-                        <div class="project-content">
-
-                            <h3>
-                                My First Project
-                            </h3>
-
-                            <p>
-                                A short description of your project
-                                will go here.
-                            </p>
-
-                            <a href="#" class="project-link">
-                                View Project <i class="bi bi-arrow-up-right"></i>
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-lg-4">
-
-                    <div class="project-card">
-
-                        <div class="project-image">
-                            Project 02
-                        </div>
-
-                        <div class="project-content">
-
-                            <h3>
-                                Another Project
-                            </h3>
-
-                            <p>
-                                A short description of your project
-                                will go here.
-                            </p>
-
-                            <a href="#" class="project-link">
-                                View Project <i class="bi bi-arrow-up-right"></i>
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-lg-4">
-
-                    <div class="project-card">
-
-                        <div class="project-image">
-                            Project 03
-                        </div>
-
-                        <div class="project-content">
-
-                            <h3>
-                                Future Project
-                            </h3>
-
-                            <p>
-                                You can add your future projects here.
-                            </p>
-
-                            <a href="#" class="project-link">
-                                View Project <i class="bi bi-arrow-up-right"></i>
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- CERTIFICATIONS -->
-    <section id="certifications" class="section certifications-section">
-
-        <div class="container">
-
-            <div class="section-title">
-                <p>LEARNING MILESTONES</p>
-                <h2>Certifications</h2>
-            </div>
-
-            <div class="row g-4">
-
-                <div class="col-md-6">
-                    <article class="certification-card">
-                        <div class="certificate-preview" aria-label="Python Essentials 1 certificate preview">
-                            <i class="bi bi-file-earmark-code"></i>
-                        </div>
-                        <div class="certification-content">
-                            <div>
-
-                                <h3>Python Essentials 1</h3>
-                                <p>Training in Python programming fundamentals, data handling, and problem solving.</p>
-                            </div>
-                            <button class="btn btn-dark certificate-button" type="button" data-bs-toggle="modal" data-bs-target="#certificateModal" data-certificate-title="Python Essentials 1 Certificate" data-certificate-label="Python Essentials 1" data-certificate-url="python.pdf">
-                                <i class="bi bi-arrows-fullscreen"></i> View Certificate
-                            </button>
+                    <article class="all-skills-card">
+                        <h3>Frontend</h3>
+                        <div class="skill-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Bootstrap</span>
                         </div>
                     </article>
-                </div>
 
-                <div class="col-md-6">
-                    <article class="certification-card">
-                        <div class="certificate-preview" aria-label="Computer hardware certificate preview">
-                            <i class="bi bi-pc-display"></i>
-                        </div>
-                        <div class="certification-content">
-                            <div>
-                                <h3>Computer Hardware Basics</h3>
-                                <p>Training in computer hardware components, maintenance, and troubleshooting fundamentals.</p>
-                            </div>
-                            <button class="btn btn-dark certificate-button" type="button" data-bs-toggle="modal" data-bs-target="#certificateModal" data-certificate-title="Computer Hardware Basics Certificate" data-certificate-label="Computer Hardware Basics" data-certificate-url="hardware.pdf">
-                                <i class="bi bi-arrows-fullscreen"></i> View Certificate
-                            </button>
+                    <article class="all-skills-card">
+                        <h3>Backend &amp; Mobile</h3>
+                        <div class="skill-tags">
+                            <span>Python</span>
+                            <span>Kotlin</span>
                         </div>
                     </article>
-                </div>
 
+                    <article class="all-skills-card">
+                        <h3>Database &amp; Cloud / BaaS</h3>
+                        <div class="skill-tags">
+                            <span>MySQL</span>
+                            <span>Firebase</span>
+                            <span>Cloudinary</span>
+                        </div>
+                        <p class="skill-note">
+                            Cloudinary — image/media management &amp; cloud storage.
+                        </p>
+                    </article>
+
+                    <article class="all-skills-card">
+                        <h3>Tools / Version Control</h3>
+                        <div class="skill-tags">
+                            <span>Git</span>
+                            <span>GitHub</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I'VE BUILT</p>
+                <h2>My Projects<span>.</span></h2>
             </div>
 
-        </div>
-
-    </section>
-
-
-    <div class="modal fade" id="certificateModal" tabindex="-1" aria-labelledby="certificateModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content certificate-modal">
-                <div class="modal-header">
-                    <h2 class="modal-title" id="certificateModalLabel">Certificate</h2>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            <article class="incidex-preview-card">
+                <div class="incidex-preview-image">
+                    <img src="images/logo.png"
+                        alt="INCIDEX - Incidents Into Actions">
+                    <span class="image-label">FEATURED PROJECT</span>
                 </div>
-                <div class="modal-body">
-                    <div class="certificate-modal-preview" id="certificateModalPlaceholder">
-                        <i class="bi bi-award"></i>
-                        <span id="certificateModalLabelText">Certificate preview</span>
+
+                <div class="incidex-preview-content">
+                    <div class="project-meta">
+                        <span>ACADEMIC PROJECT</span>
+                        <span>2026</span>
                     </div>
-                    <iframe id="certificateModalFrame" class="certificate-modal-frame" title="Certificate document preview" hidden></iframe>
+
+                    <h3>INCIDEX</h3>
+
+                    <p class="project-subtitle">
+                        Road Incident Reporting and Monitoring System
+                    </p>
+
+                    <p class="project-description">
+                        A location-based road incident reporting system designed
+                        to help users report road incidents and allow administrators
+                        to monitor reported incidents through map-based interfaces.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Kotlin</span>
+                        <span>Android</span>
+                        <span>Firebase</span>
+                        <span>GIS</span>
+                    </div>
+
+                    <button class="button button-dark" type="button"
+                        data-open-modal="incidexModal">
+                        View Project Details <span aria-hidden="true">↗</span>
+                    </button>
                 </div>
-            </div>
+            </article>
+        </section>
+
+        <!-- INCIDEX DETAILS DIALOG -->
+        <div class="modal-backdrop" id="incidexModal" aria-hidden="true">
+            <section class="dialog dialog-large" role="dialog"
+                aria-modal="true" aria-labelledby="incidexModalTitle">
+
+                <header class="dialog-header">
+                    <div>
+                        <p class="eyebrow">PROJECT DETAILS</p>
+                        <h2 id="incidexModalTitle">INCIDEX</h2>
+                    </div>
+
+                    <button class="dialog-close" type="button"
+                        data-close-modal aria-label="Close project details">×</button>
+                </header>
+
+                <div class="dialog-body">
+
+                    <section class="detail-section">
+                        <span class="section-index">01 / OVERVIEW</span>
+                        <h3>Road Incident Reporting and Monitoring System</h3>
+
+                        <p>
+                            INCIDEX is a location-based road incident reporting
+                            and monitoring system developed with a focus on the
+                            Nasugbu area. It provides a platform where users can
+                            submit road incident reports while administrators
+                            can review and monitor reported incidents through
+                            map-based interfaces.
+                        </p>
+
+                        <p>
+                            The project combines mobile application development,
+                            object-oriented programming, and geographic information
+                            system concepts to support more organized incident reporting.
+                        </p>
+                    </section>
+
+                    <section class="detail-section">
+                        <span class="section-index">02 / KEY FEATURES</span>
+                        <h3>System Features</h3>
+
+                        <div class="feature-grid">
+                            <article class="feature-item">
+                                <span aria-hidden="true">⌂</span>
+                                <div>
+                                    <h4>User Dashboard</h4>
+                                    <p>Provides users with access to the main application features and incident information.</p>
+                                </div>
+                            </article>
+
+                            <article class="feature-item">
+                                <span aria-hidden="true">⌖</span>
+                                <div>
+                                    <h4>Map Interface</h4>
+                                    <p>Displays map-based information related to road incidents and their locations.</p>
+                                </div>
+                            </article>
+
+                            <article class="feature-item">
+                                <span aria-hidden="true">!</span>
+                                <div>
+                                    <h4>Incident Reporting</h4>
+                                    <p>Allows users to submit road incident reports with relevant information.</p>
+                                </div>
+                            </article>
+
+                            <article class="feature-item">
+                                <span aria-hidden="true">▥</span>
+                                <div>
+                                    <h4>Admin Dashboard</h4>
+                                    <p>Provides administrators with an overview of reported incidents and monitoring tools.</p>
+                                </div>
+                            </article>
+
+                            <article class="feature-item">
+                                <span aria-hidden="true">◎</span>
+                                <div>
+                                    <h4>Incident Monitoring</h4>
+                                    <p>Supports administrator monitoring of incidents through a map interface.</p>
+                                </div>
+                            </article>
+
+                            <article class="feature-item">
+                                <span aria-hidden="true">⇢</span>
+                                <div>
+                                    <h4>Route Visualization</h4>
+                                    <p>Includes an admin interface for viewing route information related to an accident.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+
+                    <section class="detail-section">
+                        <span class="section-index">03 / APPLICATION PREVIEW</span>
+                        <h3>User Interface</h3>
+                        <p class="gallery-description">Screenshots of the user-side application.</p>
+
+                        <div class="screenshot-grid">
+                            <figure>
+                                <img src="images/userh.png" alt="INCIDEX User Home">
+                                <figcaption>
+                                    <strong>User Home</strong>
+                                    <span>Main user dashboard</span>
+                                </figcaption>
+                            </figure>
+
+                            <figure>
+                                <img src="images/userm.png" alt="INCIDEX User Map">
+                                <figcaption>
+                                    <strong>User Map</strong>
+                                    <span>Map interface for users</span>
+                                </figcaption>
+                            </figure>
+
+                            <figure>
+                                <img src="images/userr.png" alt="INCIDEX User Report">
+                                <figcaption>
+                                    <strong>User Report</strong>
+                                    <span>Road incident reporting screen</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </section>
+
+                    <section class="detail-section">
+                        <span class="section-index">04 / ADMIN PREVIEW</span>
+                        <h3>Admin Interface</h3>
+                        <p class="gallery-description">Screenshots of the administrator-side application.</p>
+
+                        <div class="screenshot-grid">
+                            <figure>
+                                <img src="images/adminh.png" alt="INCIDEX Admin Home">
+                                <figcaption>
+                                    <strong>Admin Home</strong>
+                                    <span>Administrator dashboard</span>
+                                </figcaption>
+                            </figure>
+
+                            <figure>
+                                <img src="images/adminm.png" alt="INCIDEX Admin Map Monitoring">
+                                <figcaption>
+                                    <strong>Admin Map Monitoring</strong>
+                                    <span>Incident map monitoring</span>
+                                </figcaption>
+                            </figure>
+
+                            <figure>
+                                <img src="images/adminr.png" alt="INCIDEX Admin Route for Accident">
+                                <figcaption>
+                                    <strong>Admin Route</strong>
+                                    <span>Accident route visualization</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </section>
+
+                    <section class="detail-section">
+                        <span class="section-index">05 / TECHNOLOGIES</span>
+                        <h3>Tools and Technologies</h3>
+
+                        <div class="project-tags">
+                            <span>Kotlin</span>
+                            <span>Android Studio</span>
+                            <span>Firebase</span>
+                            <span>Cloudinary</span>
+                            <span>GIS</span>
+                            <span>OpenStreetMap</span>
+                        </div>
+                    </section>
+
+                    <section class="detail-section">
+                        <span class="section-index">06 / PROJECT INFORMATION</span>
+                        <h3>Project Background</h3>
+
+                        <div class="project-info-grid">
+                            <div>
+                                <span>Project Name</span>
+                                <strong>INCIDEX</strong>
+                            </div>
+                            <div>
+                                <span>Project Type</span>
+                                <strong>Academic / Android Application</strong>
+                            </div>
+                            <div>
+                                <span>Project Scope</span>
+                                <strong>Nasugbu Area</strong>
+                            </div>
+                            <div>
+                                <span>Development Focus</span>
+                                <strong>OOP, Kotlin, GIS</strong>
+                            </div>
+                        </div>
+                    </section>
+
+                </div>
+
+                <footer class="dialog-footer">
+                    <a class="text-link"
+                        href="https://github.com/25-74655-source/2106_INCIDEX_Villafuerte_Banaag"
+                        target="_blank" rel="noopener noreferrer">
+                        GitHub Repository ↗
+                    </a>
+
+                    <button class="button button-outline" type="button" data-close-modal>
+                        Close
+                    </button>
+                </footer>
+            </section>
         </div>
-    </div>
 
+        <!-- CERTIFICATIONS -->
+        <section id="certifications" class="section certifications-section">
+            <div class="section-heading">
+                <p class="eyebrow">LEARNING MILESTONES</p>
+                <h2>Certifications<span>.</span></h2>
+            </div>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section contact-section">
+            <div class="certification-grid">
+                <article class="certification-card">
+                    <div class="certificate-art" aria-hidden="true">
+                        <span>PY</span>
+                        <small>Certificate</small>
+                    </div>
 
-        <div class="container text-center">
+                    <div class="certification-content">
+                        <div>
+                            <h3>Python Essentials 1</h3>
+                            <p>Training in Python programming fundamentals, data handling, and problem solving.</p>
+                        </div>
 
-            <div class="section-title">
+                        <button class="button button-dark certificate-button"
+                            type="button"
+                            data-certificate-title="Python Essentials 1 Certificate"
+                            data-certificate-label="Python Essentials 1"
+                            data-certificate-url="python.pdf">
+                            View Certificate ↗
+                        </button>
+                    </div>
+                </article>
 
-                <p>GET IN TOUCH</p>
+                <article class="certification-card">
+                    <div class="certificate-art" aria-hidden="true">
+                        <span>HW</span>
+                        <small>Certificate</small>
+                    </div>
 
-                <h2>
-                    Let's Connect
-                </h2>
+                    <div class="certification-content">
+                        <div>
+                            <h3>Computer Hardware Basics</h3>
+                            <p>Training in computer hardware components, maintenance, and troubleshooting fundamentals.</p>
+                        </div>
 
+                        <button class="button button-dark certificate-button"
+                            type="button"
+                            data-certificate-title="Computer Hardware Basics Certificate"
+                            data-certificate-label="Computer Hardware Basics"
+                            data-certificate-url="hardware.pdf">
+                            View Certificate ↗
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CERTIFICATE DIALOG -->
+        <div class="modal-backdrop" id="certificateModal" aria-hidden="true">
+            <section class="dialog certificate-dialog" role="dialog"
+                aria-modal="true" aria-labelledby="certificateModalTitle">
+
+                <header class="dialog-header">
+                    <h2 id="certificateModalTitle">Certificate</h2>
+                    <button class="dialog-close" type="button"
+                        data-close-modal aria-label="Close certificate">×</button>
+                </header>
+
+                <div class="certificate-viewer">
+                    <iframe id="certificateModalFrame"
+                        title="Certificate document preview"></iframe>
+                    <div class="certificate-placeholder" id="certificateModalPlaceholder">
+                        Certificate preview
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section contact-section">
+            <div class="section-heading">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h2>Let's Connect<span>.</span></h2>
             </div>
 
             <p class="contact-description">
-                I'm always interested in learning, building,
-                and connecting with other people in tech.
+                I'm always interested in learning, building, and connecting
+                with other people in tech.
             </p>
 
-            <a
-                href="mailto:banaagdenesse@email.com"
-                class="btn btn-primary"
-            >
-                <i class="bi bi-envelope"></i>
-                Email Me
+            <a href="mailto:banaagdenesse@email.com" class="button button-dark">
+                Email Me ↗
             </a>
 
             <div class="social-links" aria-label="Social links">
-                <a href="https://github.com/notdenzx" target="_blank" rel="noreferrer"><i class="bi bi-github"></i> GitHub</a>
-                <a href="https://www.linkedin.com/in/denesse" target="_blank" rel="noreferrer"><i class="bi bi-linkedin"></i> LinkedIn</a>
+                <a href="https://github.com/notdenzx" target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+                <a href="https://www.linkedin.com/in/denesse" target="_blank" rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
             </div>
+        </section>
 
-        </div>
+    </main>
 
-    </section>
-
-
-    <!-- FOOTER -->
-    <footer>
-
-        <p>
-            © 2026 Denesse. All rights reserved.
-        </p>
-
+    <footer class="site-footer">
+        <p>© 2026 Denesse. All rights reserved.</p>
     </footer>
-
-
-    <!-- Bootstrap JS -->
-    <script
-        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
-    </script>
-
-    <!-- Custom JavaScript -->
-    <script src="script.js"></script>
 
 </body>
 </html>
